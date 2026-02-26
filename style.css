@@ -1,0 +1,157 @@
+body { 
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFE4E4;
+}
+
+/*แทบบน*/
+.topbar {
+    background-color: #FF5B5B;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    height: 40px;
+    cursor: pointer;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #ff21;
+}
+
+.search-box input {
+    padding: 6px;
+    border: none;
+    border-radius: 4px;
+}
+
+.search-box button {
+    background-color: #FF5B5B;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 5px;
+    color: white;
+}
+
+.banner img {
+    width: 100%;
+    height: 30vh;
+}
+
+/*รายการสินค้า*/
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    border: 1px solid #FF5B5B;
+    padding: 15px;
+    text-align: center;
+    background: white;
+    text-decoration: none;
+    color: black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;      
+    object-fit: cover;  
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    color: #FF5B5B;
+}
+
+.price {
+    color: #FF5B5B;
+    font-weight: bold;
+}
+
+/*รายละเอียดสินค้า*/
+.product-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0 60px 0;
+}
+
+.product-container {
+    width: 50%;
+    background: white;
+    padding: 40px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.product-container img {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FF5B5B;
+    margin-top: 20px;
+}
+
+.product-desc {
+    color: #999;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.product-price {
+    font-size: 30px;
+    font-weight: bold;
+    color: #FF5B5B;
+    margin-top: 60px;
+}
+
+.buy-btn {
+    margin-top: 25px;
+    background-color: #FF5B5B;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/*สั่งซื้อสำเร็จ*/
+.success-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-container h1 {
+    font-size: 40px;
+    color: #FF5B5B;
+}
+
+.success-container a {
+    margin-top: 20px;
+    background-color: #FF5B5B;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+}
